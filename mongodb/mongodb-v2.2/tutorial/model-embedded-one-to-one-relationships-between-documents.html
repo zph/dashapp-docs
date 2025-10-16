@@ -5,6 +5,8 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
 
 <head>
+    <link href="_pagefind/pagefind.css" rel="stylesheet">
+    
   <link href='https://fonts.googleapis.com/css?family=Inconsolata' rel='stylesheet' type='text/css' /><title>Model Embedded One-to-One Relationships Between Documents &mdash; MongoDB Manual</title><link rel="shortcut icon" href="https://www.mongodb.com/docs/assets/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -75,6 +77,8 @@
    });
 </script></head>
 <body data-project="manual" data-project-title="MongoDB Manual" data-branch="v2.2" data-enable-marian=1 data-eol="True">
+    <div id="search"></div>
+    
   <!-- Google Tag Manager -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-GDFN"
                     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -276,5 +280,12 @@ complete patron information with one query.</p>
   <script type="text/javascript">
   // Bootstrap array of links that should trigger a full page reload
   window.docsExcludedNav = [];
-  </script></body>
+  </script>
+    <script src="_pagefind/pagefind.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        window.addEventListener('DOMContentLoaded', function() {
+            new PagefindUI({ element: "#search" });
+        });
+    </script>
+    </body>
 </html>
